@@ -38,6 +38,13 @@ cd three-kingdoms-advisory
 *customize-context three-kingdoms  # โหลดการตั้งค่าสามก๊ก
 ```
 
+### 🐾 สำหรับผู้ใช้ OpenClaw (สำหรับมือใหม่)
+หากคุณใช้งาน **OpenClaw** (AI Agent ยอดฮิต) คุณสามารถนำทีมที่ปรึกษาสามก๊กไปใช้เป็น Persona หรือ AgentSkill ได้ง่ายๆ:
+1. เปิดแอป OpenClaw
+2. พิมพ์คำสั่ง `@workspace add` แล้วลากโฟลเดอร์ `three-kingdoms-advisory` ไปใส่ในหน้าต่างแชท
+3. พิมพ์คำสั่ง `/load_persona .personas/three-kingdoms-advisory.md` เพื่อปลุกทีมที่ปรึกษาให้ตื่นขึ้นมา
+4. เริ่มพูดคุยและปรึกษาธุรกิจกับเหล่ากุนซือได้เลย! (เช่น *"ขงเบ้ง ช่วยวิเคราะห์ตลาดให้หน่อย"* หรือ *"โจโฉ เรากำลังเจอปัญหาการเงิน จัดการยังไงดี"*)
+
 ---
 
 ## 👥 สมาชิกทีมที่ปรึกษา (The Advisory Board)
