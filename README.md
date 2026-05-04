@@ -20,7 +20,7 @@
 
 ### ขั้นตอนที่ 1: Clone Repository
 ```bash
-git clone https://github.com/yourusername/three-kingdoms-advisory.git
+git clone https://github.com/tksoft11/three-kingdoms-advisory.git
 cd three-kingdoms-advisory
 ```
 
