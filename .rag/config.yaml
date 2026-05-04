@@ -1,0 +1,2 @@
+rag_enabled: true
+vector_db: default

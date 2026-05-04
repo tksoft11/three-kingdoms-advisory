@@ -1,0 +1,4 @@
+template_name: crisis-plan
+fields:
+  - risk_level
+  - mitigation

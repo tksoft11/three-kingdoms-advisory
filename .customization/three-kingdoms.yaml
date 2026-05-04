@@ -1,0 +1,19 @@
+# Customization Configuration for Three Kingdoms Consulting
+# Comment: Developed by Tawatchai Saekuai
+# Version: 1.9
+# Date: 2025-09-30
+context_name: three-kingdoms
+enabled_features: [mcp, rag, multilingual, explainability, data-quality]
+default_language: th
+guidance_level: basic
+custom_templates:
+  [
+    .templates/strategic-plan.yaml,
+    .templates/culture-report.yaml,
+    .templates/crisis-plan.yaml,
+    .templates/continuity-plan.yaml,
+    .templates/tactical-report.yaml,
+    .templates/logistics-report.yaml,
+    .templates/diplomacy-report.yaml,
+  ]
+custom_personas: [.personas/three-kingdoms-advisory.md]

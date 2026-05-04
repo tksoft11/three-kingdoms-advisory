@@ -1,0 +1,4 @@
+template_name: diplomacy-report
+fields:
+  - alliance_status
+  - negotiation_points

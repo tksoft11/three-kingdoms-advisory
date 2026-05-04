@@ -1,0 +1,4 @@
+template_name: tactical-report
+fields:
+  - short_term_goal
+  - impact

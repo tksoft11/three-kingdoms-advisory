@@ -1,0 +1,4 @@
+template_name: continuity-plan
+fields:
+  - succession
+  - operations

@@ -1,0 +1,5 @@
+template_name: strategic-plan
+fields:
+  - title
+  - analysis
+  - execution
